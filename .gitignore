@@ -1,3 +1,4 @@
 .DS_Store
 xcuserdata
 .claude
+.DS_Store xcuserdata/ *.xcuserstate
