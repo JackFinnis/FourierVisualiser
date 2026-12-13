@@ -100,7 +100,7 @@ struct ContentView: View {
                             Label("Write a Review", systemImage: "star")
                         }
                         Link(destination: URL(string: "https://apps.apple.com/developer/1633101066")!) {
-                            Label("More Apps", systemImage: "square.grid.2x2")
+                            Label("More Japps", systemImage: "j.square")
                         }
                     }
                 }
